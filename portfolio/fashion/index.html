@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Humberto Barbosa 71693 | Portfolio Project | Snazzy Fashion</title>
+    <meta
+      name="description"
+      content="Fashions you will love at prices you can afford. Look great. Feel fantastic."
+    />
+    <!-- Preload large background image file below. -->
+
+    <!-- Link to Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Paste all CSS styles here -->
+    <style type="text/tailwindcss">
+      header h1,
+      header h2,
+      section h2,
+      section p {
+        font-family: "playfair Display", serif;
+      }
+
+      /* ===== Hero (image background) ===== */
+      /* ===== Hero (video background) ===== */
+
+      /* ===== Hero (video background) ===== */
+
+      @layer components {
+        /* Layers, bottom to top:
+       1. poster   2. video   3. tinted overlay   4. headings */
+
+        .hero {
+          @apply relative isolate flex w-full items-center justify-center overflow-hidden px-6 py-16 md:px-12 md:py-20;
+        }
+
+        .hero-content {
+          @apply relative z-30 w-full max-w-5xl;
+        }
+
+        .hero-centre {
+          text-align: center;
+        }
+
+        .hero-centre .hero-content {
+          margin-left: auto;
+          margin-right: auto;
+        }
+
+        .hero h1 {
+          @apply font-sans text-4xl font-normal leading-[1.1] tracking-tight text-shadow-lg/30 md:text-6xl;
+          overflow-wrap: anywhere;
+          white-space: pre-wrap;
+        }
+
+        .hero h2 {
+          @apply mt-8 font-sans text-lg font-normal leading-snug text-shadow-lg/30 md:text-2xl;
+          overflow-wrap: anywhere;
+          white-space: pre-wrap;
+        }
+
+        /* Video background: the poster shows until the video plays */
+        .hero-poster {
+          @apply absolute inset-0 z-0 bg-cover bg-center bg-no-repeat;
+          background-image: url("assets/videos/hero-still.jpg");
+        }
+
+        /* The video plays over the poster. Visitors who prefer reduced
+       motion see only the still poster. */
+        .hero-video {
+          @apply pointer-events-none absolute inset-0 z-10 h-full w-full object-cover object-center motion-reduce:hidden;
+        }
+
+        /* Tinted overlay */
+        .hero-overlay {
+          @apply pointer-events-none absolute inset-0 z-20;
+        }
+      }
+
+      /* ===== One-column section ===== */
+      @layer components {
+        .one-col {
+          @apply w-full px-6 py-16 md:px-12 md:py-24;
+        }
+
+        /* Single column, at most 112ch wide (about 1270px, measured
+       at 18px text) from the md breakpoint. */
+        .one-col-content {
+          @apply mx-auto w-full text-lg md:max-w-[112ch];
+        }
+
+        .one-col-centre {
+          @apply text-center;
+        }
+
+        .one-col h2 {
+          @apply text-4xl md:text-5xl font-normal leading-tight tracking-tight;
+          overflow-wrap: anywhere;
+          white-space: pre-wrap;
+        }
+
+        .one-col p {
+          @apply mt-5 text-xl leading-relaxed md:text-2xl;
+          overflow-wrap: anywhere;
+          white-space: pre-wrap;
+        }
+
+        .one-col h2 + p {
+          @apply mt-3;
+        }
+
+        /* Image: fills the column and scales down */
+        .one-col-image {
+          @apply mt-6 block h-auto w-full;
+        }
+
+        .one-col-image + p {
+          @apply mt-6;
+        }
+
+        /* Whatever comes first starts at the top */
+        .one-col-content > :first-child {
+          @apply mt-0;
+        }
+
+        /* Link: underlined in both states; its colours are classes in the HTML.
+       Thickness and offset are in em, so they scale with the text. */
+        .one-col-link {
+          @apply underline decoration-[length:0.11em] underline-offset-[0.3em] transition-colors;
+        }
+
+        .one-col-link:focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 2px;
+          border-radius: 2px;
+        }
+
+        /* Badge: a short label above the H2. Its shape, weight and
+       colours are classes in the HTML. */
+        .one-col-badge {
+          @apply mb-5 inline-block px-3 py-1.5 text-sm font-normal;
+          overflow-wrap: anywhere;
+          white-space: pre-wrap;
+        }
+
+        .one-col .one-col-badge + * {
+          @apply mt-0;
+        }
+
+        /* Buttons: links styled as buttons, after the text. Their style,
+       shape and colours are classes in the HTML. */
+        .one-col-buttons {
+          @apply mt-8 flex flex-wrap gap-4 md:gap-x-6;
+        }
+
+        .one-col-centre .one-col-buttons {
+          @apply justify-center;
+        }
+
+        .one-col-button {
+          @apply inline-flex items-center justify-center gap-2 border-2 border-transparent px-7 py-3 text-base font-semibold no-underline transition-colors duration-200 focus-visible:outline-offset-4;
+        }
+
+        /* Optional icon after the button text */
+        .one-col-button-icon {
+          @apply size-5 shrink-0 transition-transform duration-200;
+        }
+
+        /* Arrows nudge in their direction on hover */
+        .one-col-button:hover .one-col-icon-nudge-right {
+          @apply motion-safe:translate-x-0.75;
+        }
+
+        .one-col-button:hover .one-col-icon-nudge-up-right {
+          @apply motion-safe:translate-x-0.5 motion-safe:-translate-y-0.5;
+        }
+      }
+      /* ===== two-column section ===== */
+    </style>
+    <!-- End of CSS styles -->
+
+    <!-- Paste Google Fonts below -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Paste hero block with <header> tag below-->
+    <!-- Hero -->
+
+    <header class="hero hero-centre">
+      <div class="hero-poster" aria-hidden="true"></div>
+      <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="assets/videos/hero-still.jpg"
+        aria-hidden="true"
+      >
+        <source src="assets/videos/hero-video.mp4" />
+      </video>
+      <div class="hero-overlay bg-black opacity-40" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1
+          class="text-6xl md:text-8xl font-serif text-white tracking-[-0.050em]"
+        >
+          SUPER SNAZZY
+        </h1>
+        <h2 class="font-serif text-white tracking-[-0.025em]">
+          Fashions you will love at prices you can afford.
+        </h2>
+      </div>
+    </header>
+
+    <main>
+      <!-- Paste all sections below-->
+      <!-- One-column section -->
+      <section class="one-col one-col-centre bg-green-800">
+        <div class="one-col-content">
+          <h2 class="text-white font-bold text-5xl md:text-6xl">
+            Nice section heading
+          </h2>
+          <p class="text-white text-2xl md:text-3xl">
+            Leverage
+            <a href="#" class="one-col-link text-white hover:text-green-200"
+              >agile frameworks</a
+            >
+            to provide a robust synopsis for high-level overviews. Iterative
+            approaches to corporate strategy foster collaborative thinking to
+            further the overall value proposition. At the end of the day, going
+            forward, a new paradigm that has evolved from Generation X is on the
+            runway heading towards a streamlined cloud solution. User-generated
+            content in real-time will have multiple touchpoints.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -16,11 +16,16 @@
 
     <!-- Paste all CSS styles here -->
     <style type="text/tailwindcss">
+      html {
+        scroll-behavior: smooth;
+        scroll-padding: 20px;
+      }
+
       header h1,
       header h2,
       section h2,
       section p {
-        font-family: "playfair Display", serif;
+        font-family: "Playfair Display", serif;
       }
 
       /* ===== Hero (image background) ===== */
@@ -603,8 +608,25 @@
           </h2>
           <p class="text-white text-2xl md:text-3xl">
             Welcome to Europe's number one fashion retailer. No one rivals our
-            collection of hats, scarves, t-shirts, and footwear. And we place
-            customer satisfaction at the heart of all we do.
+            collection of
+            <a href="#hats" class="one-col-link text-white hover:text-green-100"
+              >hats</a
+            >,
+            <a
+              href="#scarves"
+              class="one-col-link text-white hover:text-green-100"
+              >scarves</a
+            >,
+            <a
+              href="#t-shirts"
+              class="one-col-link text-white hover:text-green-100"
+              >t-shirts</a
+            >, and
+            <a
+              href="#footwear"
+              class="one-col-link text-white hover:text-green-100"
+              >footwear</a
+            >. And we place customer satisfaction at the heart of all we do.
           </p>
         </div>
       </section>
@@ -612,7 +634,7 @@
       <!-- One-column section -->
       <section class="one-col bg-slate-100">
         <div class="one-col-content">
-          <h2 class="text-black font-bold">Hats</h2>
+          <h2 class="text-black font-bold" id="hats">Hats</h2>
 
           <p class="text-black">
             Shop our massive collection of fashion headwear, hats and caps. We
@@ -663,7 +685,7 @@
       <!-- One-column section -->
       <section class="one-col bg-white">
         <div class="one-col-content">
-          <h2 class="text-black font-bold">Scarves</h2>
+          <h2 class="text-black font-bold" id="scarves">Scarves</h2>
 
           <p class="text-black">
             Discover our beautiful range of scarves for all occasions in a wide
@@ -713,7 +735,7 @@
       <!-- One-column section -->
       <section class="one-col bg-white">
         <div class="one-col-content">
-          <h2 class="text-black font-bold">T-shirts</h2>
+          <h2 class="text-black font-bold" id="t-shirts">T-shirts</h2>
 
           <p class="text-black">
             Be unique. Check out our vast collection of t-shirts ethically
@@ -763,7 +785,7 @@
       <!-- One-column section -->
       <section class="one-col bg-slate-100">
         <div class="one-col-content">
-          <h2 class="text-black font-bold">Footwear</h2>
+          <h2 class="text-black font-bold" id="footwear">Footwear</h2>
 
           <p class="text-black">
             Shop our fabulous selection of women’s footwear right here. Our
@@ -816,7 +838,9 @@
         class="four-col four-col-cards-centre four-col-bordered bg-green-800"
       >
         <div class="four-col-intro">
-          <h2 class="text-white font-bold four-col-large">Happy Customers</h2>
+          <h2 class="text-white font-bold four-col-large" id="happy-customers">
+            Happy Customers
+          </h2>
           <p class="text-white four-col-large">
             Over half of Super Snazzy customers are repeat purchasers.
           </p>

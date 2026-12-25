@@ -16,7 +16,17 @@
 
     <style type="text/tailwindcss">
       /* Paste all CSS styles here */
-
+      body {
+        font-family: "Work Sans", sans-serif;
+      }
+      h1,
+      h2,
+      h3,
+      .site-nav-link,
+      .site-footer-name {
+        font-family: "Bebas Neue", sans-serif;
+        letter-spacing: 0.02em;
+      }
       /* Navbar: logo on the left, links on the right. Below lg (1024px)
        the links move into a drop-down menu, opened by the menu button. */
       .site-nav {
@@ -463,18 +473,47 @@
         }
       }
     </style>
+
+    <!-- Favicons -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="../assets/img/favicons/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="../assets/img/favicons/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="../assets/img/favicons/favicon-16x16.png"
+    />
+    <link rel="manifest" href="../assets/img/favicons/site.webmanifest" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
     <!--Jose Humberto Barbosa 71693-->
   </head>
 
   <body>
-    <nav class="site-nav bg-slate-900" aria-label="Main">
+    <nav class="site-nav bg-stone-950" aria-label="Main">
       <div class="site-nav-bar">
         <a class="site-nav-logo" href="../index.html"
-          ><img src="../assets/img/logo-white.png" alt="Humberto Barbosa"
+          ><img src="../assets/img/logo-tigre.png" alt="Tigre Humberto Barbosa"
         /></a>
         <button
           type="button"
-          class="site-nav-toggle text-slate-300"
+          class="site-nav-toggle text-stone-300"
           aria-expanded="false"
           aria-controls="site-nav-menu"
           aria-label="Menu"
@@ -510,10 +549,10 @@
             />
           </svg>
         </button>
-        <ul id="site-nav-menu" class="site-nav-menu bg-slate-900">
+        <ul id="site-nav-menu" class="site-nav-menu bg-stone-950">
           <li>
             <a
-              class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300"
+              class="site-nav-link text-stone-300 hover:text-white aria-[current=page]:text-amber-400"
               href="../index.html"
               >HOME</a
             >
@@ -521,14 +560,14 @@
           <li>
             <a
               href="../portfolio/index.html"
-              class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300"
+              class="site-nav-link text-stone-300 hover:text-white aria-[current=page]:text-amber-400"
               >PORTFOLIO</a
             >
           </li>
           <li>
             <a
               aria-current="page"
-              class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300"
+              class="site-nav-link text-stone-300 hover:text-white aria-[current=page]:text-amber-400"
               href="index.html"
               >STORE</a
             >
@@ -536,7 +575,7 @@
           <li>
             <a
               href="../contact/index.html"
-              class="site-nav-button rounded-lg bg-sky-300 text-slate-900 hover:bg-sky-500"
+              class="site-nav-button rounded-lg bg-amber-400 text-stone-950 hover:bg-amber-500"
               >CONTACT</a
             >
           </li>
@@ -545,10 +584,10 @@
     </nav>
 
     <!-- Hero -->
-    <header class="hero bg-sky-950">
+    <header class="hero bg-stone-900">
       <div class="hero-content">
-        <h1 class="text-sky-300 tracking-[-0.050em]">Store</h1>
-        <h2 class="text-slate-300 tracking-[-0.025em]">
+        <h1 class="text-amber-400 tracking-[-0.050em]">Store</h1>
+        <h2 class="text-stone-300 tracking-[-0.025em]">
           A selection of hand-picked quality books from Amazon to enhance your
           web design, web development, digital business and programming skills.
         </h2>
@@ -557,7 +596,7 @@
 
     <main>
       <!-- Four-column section -->
-      <section class="four-col four-col-cards-centre bg-slate-900">
+      <section class="four-col four-col-cards-centre bg-stone-950">
         <div class="four-col-grid">
           <article class="four-col-card">
             <div class="four-col-image">
@@ -578,7 +617,7 @@
               <div class="four-col-buttons">
                 <a
                   href="https://www.amazon.ie/dp/1925836363/ref=nosim?tag=hbarbosa-21"
-                  class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100"
+                  class="four-col-button rounded-lg bg-amber-200 text-stone-950 hover:bg-amber-100"
                 >
                   Learn more
                   <svg
@@ -618,7 +657,7 @@
               <div class="four-col-buttons">
                 <a
                   href="https://www.amazon.ie/dp/1849693188/ref=nosim?tag=hbarbosa-21"
-                  class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100"
+                  class="four-col-button rounded-lg bg-amber-200 text-stone-950 hover:bg-amber-100"
                 >
                   Learn more
                   <svg
@@ -658,7 +697,7 @@
               <div class="four-col-buttons">
                 <a
                   href="https://www.amazon.ie/dp/0648053709/ref=nosim?tag=hbarbosa-21"
-                  class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100"
+                  class="four-col-button rounded-lg bg-amber-200 text-stone-950 hover:bg-amber-100"
                 >
                   Learn more
                   <svg
@@ -696,7 +735,7 @@
               <div class="four-col-buttons">
                 <a
                   href="https://www.amazon.ie/dp/1706664680/ref=nosim?tag=hbarbosa-21"
-                  class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100"
+                  class="four-col-button rounded-lg bg-amber-200 text-stone-950 hover:bg-amber-100"
                 >
                   Learn more
                   <svg
@@ -724,17 +763,17 @@
 
     <!-- Footer: replaces the empty <footer> in the starter page -->
     <footer class="site-footer">
-      <div class="site-footer-main bg-sky-950">
+      <div class="site-footer-main bg-stone-900">
         <div class="site-footer-inner">
           <p class="site-footer-name text-white font-bold">Humberto Barbosa</p>
-          <p class="site-footer-tagline text-slate-300 italic">
+          <p class="site-footer-tagline text-stone-300 italic">
             Frontend Developer
           </p>
           <nav class="site-footer-nav" aria-label="Footer">
             <ul class="site-footer-links">
               <li>
                 <a
-                  class="site-footer-link text-sky-300 hover:text-sky-100"
+                  class="site-footer-link text-amber-400 hover:text-amber-100"
                   href="../index.html"
                   >Home</a
                 >
@@ -742,13 +781,13 @@
               <li>
                 <a
                   href="../portfolio/index.html"
-                  class="site-footer-link text-sky-300 hover:text-sky-100"
+                  class="site-footer-link text-amber-400 hover:text-amber-100"
                   >Portfolio</a
                 >
               </li>
               <li>
                 <a
-                  class="site-footer-link text-sky-300 hover:text-sky-100"
+                  class="site-footer-link text-amber-400 hover:text-amber-100"
                   href="index.html"
                   >Store</a
                 >
@@ -756,7 +795,7 @@
               <li>
                 <a
                   href="../contact/index.html"
-                  class="site-footer-link text-sky-300 hover:text-sky-100"
+                  class="site-footer-link text-amber-400 hover:text-amber-100"
                   >Contact</a
                 >
               </li>
@@ -764,7 +803,7 @@
               <li>
                 <a
                   href="../privacy.html"
-                  class="site-footer-link text-sky-300 hover:text-sky-100"
+                  class="site-footer-link text-amber-400 hover:text-amber-100"
                   >Legal &amp; Privacy</a
                 >
               </li>
@@ -775,7 +814,7 @@
               <a
                 href="https://www.linkedin.com/in/jose-humberto-barbosa-035517170/"
                 aria-label="LinkedIn"
-                class="text-sky-300 hover:text-sky-100"
+                class="text-amber-400 hover:text-amber-100"
                 ><svg
                   class="site-footer-icon"
                   xmlns="http://www.w3.org/2000/svg"
@@ -792,7 +831,7 @@
               <a
                 href="https://github.com/Humberto-Barbosa/Humberto-Barbosa.github.io"
                 aria-label="GitHub"
-                class="text-sky-300 hover:text-sky-100"
+                class="text-amber-400 hover:text-amber-100"
                 ><svg
                   class="site-footer-icon"
                   xmlns="http://www.w3.org/2000/svg"
@@ -808,8 +847,8 @@
           </ul>
         </div>
       </div>
-      <div class="site-footer-bottom bg-slate-900">
-        <p class="text-slate-200">
+      <div class="site-footer-bottom bg-stone-950">
+        <p class="text-stone-300">
           Copyright © 2026 Humberto Barbosa. All rights reserved.
         </p>
       </div>

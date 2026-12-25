@@ -14,7 +14,17 @@
 
     <style type="text/tailwindcss">
       /* Paste all CSS styles here */
-
+      body {
+        font-family: "Work Sans", sans-serif;
+      }
+      h1,
+      h2,
+      h3,
+      .site-nav-link,
+      .site-footer-name {
+        font-family: "Bebas Neue", sans-serif;
+        letter-spacing: 0.02em;
+      }
       /* ===== Navbar ===== */
 
       @layer components {
@@ -548,7 +558,33 @@
       })();
     </script>
     <!-- End Inspectlet Asynchronous Code -->
-
+    <link rel="preload" href="assets/img/hero-image.jpg" as="image" />
+    <!-- Favicons -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/img/favicons/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/img/favicons/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/img/favicons/favicon-16x16.png"
+    />
+    <link rel="manifest" href="assets/img/favicons/site.webmanifest" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
     <!--Jose Humberto Barbosa 71693-->
   </head>
 
@@ -557,14 +593,14 @@
      Copy JS too: the script opens and closes the menu on phones. -->
     <!-- aria-current="page" marks the link to the page you are on.
      On each page, move it to that page's link. -->
-    <nav class="site-nav bg-slate-900" aria-label="Main">
+    <nav class="site-nav bg-stone-950" aria-label="Main">
       <div class="site-nav-bar">
         <a class="site-nav-logo" href="index.html"
-          ><img src="assets/img/logo-white.png" alt="Humberto Barbosa"
+          ><img src="assets/img/logo-tigre.png" alt="Tigre Humberto Barbosa"
         /></a>
         <button
           type="button"
-          class="site-nav-toggle text-slate-300"
+          class="site-nav-toggle text-stone-300"
           aria-expanded="false"
           aria-controls="site-nav-menu"
           aria-label="Menu"
@@ -600,11 +636,11 @@
             />
           </svg>
         </button>
-        <ul id="site-nav-menu" class="site-nav-menu bg-slate-900">
+        <ul id="site-nav-menu" class="site-nav-menu bg-stone-950">
           <li>
             <a
               aria-current="page"
-              class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300"
+              class="site-nav-link text-stone-300 hover:text-white aria-[current=page]:text-amber-400"
               href="index.html"
               >HOME</a
             >
@@ -612,21 +648,21 @@
           <li>
             <a
               href="portfolio/index.html"
-              class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300"
+              class="site-nav-link text-stone-300 hover:text-white aria-[current=page]:text-amber-400"
               >PORTFOLIO</a
             >
           </li>
           <li>
             <a
               href="store/index.html"
-              class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300"
+              class="site-nav-link text-stone-300 hover:text-white aria-[current=page]:text-amber-400"
               >STORE</a
             >
           </li>
           <li>
             <a
               href="contact/index.html"
-              class="site-nav-button rounded-lg bg-sky-300 text-slate-900 hover:bg-sky-500"
+              class="site-nav-button rounded-lg bg-amber-400 text-stone-950 hover:bg-amber-500"
               >CONTACT</a
             >
           </li>
@@ -636,23 +672,23 @@
 
     <!-- Hero (split) -->
     <header
-      class="hero hero-min-height bg-sky-950 bg-[linear-gradient(180deg,var(--color-sky-950),50%,var(--color-slate-900))]"
+      class="hero hero-min-height bg-stone-900 bg-[linear-gradient(180deg,var(--color-stone-900),50%,var(--color-stone-950))]"
     >
       <div class="hero-split-grid">
         <div class="hero-content">
-          <h1 class="text-slate-50 tracking-[-0.050em] font-normal">
-            Humberto<br class="max-md:hidden" /><span class="text-blue-400"
+          <h1 class="text-amber-50 tracking-[-0.050em] font-normal">
+            Humberto<br class="max-md:hidden" /><span class="text-amber-400"
               >Barbosa</span
             >
           </h1>
-          <h2 class="text-slate-300 tracking-[-0.025em] font-normal">
+          <h2 class="text-stone-300 tracking-[-0.025em] font-normal">
             I am an innovative front-end developer who loves to build
             human-friendly interfaces.
           </h2>
           <div class="hero-buttons">
             <a
               href="contact/index.html"
-              class="hero-button rounded-lg bg-sky-300 text-slate-900 hover:bg-sky-200"
+              class="hero-button rounded-lg bg-amber-400 text-slate-900 hover:bg-amber-300"
             >
               Get in touch
               <svg
@@ -673,7 +709,7 @@
             </a>
             <a
               href="portfolio/index.html"
-              class="hero-button hero-button-secondary rounded-lg border-sky-300 text-sky-300 hover:border-sky-200 hover:text-sky-200"
+              class="hero-button hero-button-secondary rounded-lg border-amber-400 text-amber-400 hover:border-amber-300 hover:text-amber-200"
             >
               View my work
               <svg
@@ -698,8 +734,8 @@
         <div class="hero-split-media">
           <img
             class="hero-split-image"
-            src="assets/img/home-page.jpg"
-            alt="Home Page image"
+            src="assets/img/hero-image.jpg"
+            alt="Cybernetic tiger hero image"
             fetchpriority="high"
           />
         </div>
@@ -708,21 +744,21 @@
 
     <main>
       <!-- Three-column section -->
-      <section class="three-col bg-slate-900">
+      <section class="three-col bg-stone-900">
         <div class="three-col-intro">
-          <h2 class="text-sky-300 font-normal">Recent projects</h2>
-          <p class="text-slate-200">
+          <h2 class="text-amber-400 font-normal">Recent projects</h2>
+          <p class="text-stone-200">
             Below you can see some examples of my recent work. Check out my
             complete portfolio of
             <a
               href="portfolio/index.html"
-              class="text-sky-300 hover:text-sky-500 underline"
+              class="text-amber-400 hover:text-amber-500 underline"
               >frontend development</a
             >
             projects. Have a project you would like to discuss?
             <a
               href="contact/index.html"
-              class="text-sky-300 hover:text-sky-500 underline"
+              class="text-amber-400 hover:text-amber-500 underline"
               >Let's make something great together!</a
             >
           </p>
@@ -739,15 +775,15 @@
               />
             </div>
             <div class="three-col-card-body">
-              <h3 class="text-sky-200 font-normal">Crypto Wallet</h3>
-              <p class="text-slate-300">
+              <h3 class="text-amber-200 font-normal">Crypto Wallet</h3>
+              <p class="text-stone-300">
                 A dark-themed responsive single-page website for a fictitious
                 crypto wallet.
               </p>
               <div class="three-col-buttons">
                 <a
                   href="portfolio/crypto-wallet/index.html"
-                  class="three-col-button rounded-full bg-sky-300 text-slate-900 hover:bg-sky-200"
+                  class="three-col-button rounded-full bg-amber-400 text-stone-950 hover:bg-amber-300"
                 >
                   Learn more
                   <svg
@@ -780,15 +816,15 @@
               />
             </div>
             <div class="three-col-card-body">
-              <h3 class="text-sky-200 font-normal">Snazzy Fashion</h3>
-              <p class="text-slate-300">
+              <h3 class="text-amber-200 font-normal">Snazzy Fashion</h3>
+              <p class="text-stone-300">
                 A web page for a fashion retailer with a background video that
                 plays in a continuous loop.
               </p>
               <div class="three-col-buttons">
                 <a
                   href="portfolio/fashion/index.html"
-                  class="three-col-button rounded-full bg-sky-300 text-slate-900 hover:bg-sky-200"
+                  class="three-col-button rounded-full bg-amber-400 text-stone-950 hover:bg-amber-300"
                 >
                   Learn more
                   <svg
@@ -821,15 +857,15 @@
               />
             </div>
             <div class="three-col-card-body">
-              <h3 class="text-sky-200 font-normal">Smooth Smoothies</h3>
-              <p class="text-slate-300">
+              <h3 class="text-amber-200 font-normal">Smooth Smoothies</h3>
+              <p class="text-stone-300">
                 A multi-column, grid-based page layout and hero image with a
                 tinted overlay.
               </p>
               <div class="three-col-buttons">
                 <a
                   href="portfolio/smoothies/index.html"
-                  class="three-col-button rounded-full bg-sky-300 text-slate-900 hover:bg-sky-200"
+                  class="three-col-button rounded-full bg-amber-400 text-stone-950 hover:bg-amber-300"
                 >
                   Learn more
                   <svg
@@ -857,17 +893,17 @@
 
     <!-- Footer: replaces the empty <footer> in the starter page -->
     <footer class="site-footer">
-      <div class="site-footer-main bg-sky-950">
+      <div class="site-footer-main bg-stone-900">
         <div class="site-footer-inner">
           <p class="site-footer-name text-white font-bold">Humberto Barbosa</p>
-          <p class="site-footer-tagline text-slate-300 italic">
+          <p class="site-footer-tagline text-stone-300 italic">
             Frontend Developer
           </p>
           <nav class="site-footer-nav" aria-label="Footer">
             <ul class="site-footer-links">
               <li>
                 <a
-                  class="site-footer-link text-sky-300 hover:text-sky-100"
+                  class="site-footer-link text-amber-400 hover:text-amber-200"
                   href="index.html"
                   >Home</a
                 >
@@ -875,21 +911,21 @@
               <li>
                 <a
                   href="portfolio/index.html"
-                  class="site-footer-link text-sky-300 hover:text-sky-100"
+                  class="site-footer-link text-amber-400 hover:text-amber-100"
                   >Portfolio</a
                 >
               </li>
               <li>
                 <a
                   href="store/index.html"
-                  class="site-footer-link text-sky-300 hover:text-sky-100"
+                  class="site-footer-link text-amber-400 hover:text-amber-100"
                   >Store</a
                 >
               </li>
               <li>
                 <a
                   href="contact/index.html"
-                  class="site-footer-link text-sky-300 hover:text-sky-100"
+                  class="site-footer-link text-amber-400 hover:text-amber-100"
                   >Contact</a
                 >
               </li>
@@ -897,7 +933,7 @@
               <li>
                 <a
                   href="privacy.html"
-                  class="site-footer-link text-sky-300 hover:text-sky-100"
+                  class="site-footer-link text-amber-400 hover:text-amber-100"
                   >Legal &amp; Privacy</a
                 >
               </li>
@@ -908,7 +944,7 @@
               <a
                 href="https://www.linkedin.com/in/jose-humberto-barbosa-035517170/"
                 aria-label="LinkedIn"
-                class="text-sky-300 hover:text-sky-100"
+                class="text-amber-400 hover:text-amber-100"
                 ><svg
                   class="site-footer-icon"
                   xmlns="http://www.w3.org/2000/svg"
@@ -925,7 +961,7 @@
               <a
                 href="https://github.com/Humberto-Barbosa/Humberto-Barbosa.github.io"
                 aria-label="Github"
-                class="text-sky-300 hover:text-sky-100"
+                class="text-amber-400 hover:text-amber-100"
                 ><svg
                   class="site-footer-icon"
                   xmlns="http://www.w3.org/2000/svg"
@@ -941,8 +977,8 @@
           </ul>
         </div>
       </div>
-      <div class="site-footer-bottom bg-slate-900">
-        <p class="text-slate-300">
+      <div class="site-footer-bottom bg-stone-950">
+        <p class="text-stone-300">
           Copyright © 2026 Humberto Barbosa. All rights reserved.
         </p>
       </div>
